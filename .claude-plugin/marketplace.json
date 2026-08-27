@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "siemba",
-      "source": ".",
+      "source": "./",
       "description": "Connects Claude to Siemba's Continuous Threat Exposure Management platform — run GenPT AI-driven pentests, review EASM findings, and manage assets without leaving the chat.",
       "version": "1.0.0"
     }
