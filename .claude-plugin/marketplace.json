@@ -1,0 +1,17 @@
+{
+  "name": "siemba-claude-plugin",
+  "owner": {
+    "name": "Siemba",
+    "email": "support@siemba.io",
+    "url": "https://siemba.io"
+  },
+  "description": "Siemba's official Claude plugin marketplace",
+  "plugins": [
+    {
+      "name": "siemba",
+      "source": ".",
+      "description": "Connects Claude to Siemba's Continuous Threat Exposure Management platform — run GenPT AI-driven pentests, review EASM findings, and manage assets without leaving the chat.",
+      "version": "1.0.0"
+    }
+  ]
+}
