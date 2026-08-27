@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "siemba": {
+      "type": "http",
+      "url": "https://mcp.app.siemba.com/mcp"
+    }
+  }
+}

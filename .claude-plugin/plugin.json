@@ -1,0 +1,12 @@
+{
+  "name": "siemba",
+  "description": "Connects Claude to Siemba's Continuous Threat Exposure Management platform — run GenPT AI-driven pentests, review EASM findings, and manage assets without leaving the chat.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Siemba",
+    "email": "support@siemba.io"
+  },
+  "homepage": "https://siemba.io",
+  "repository": "https://github.com/siemba/siemba-claude-plugin",
+  "license": "MIT"
+}
